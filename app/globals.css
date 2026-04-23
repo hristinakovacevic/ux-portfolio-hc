@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-title-bg: var(--title-bg);
+  --color-case-bg: var(--case-bg);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-noto: var(--font-noto-serif)
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+    --title-bg: #4b4c4d;
+    --case-bg: #2b2c2d;
+  }
+}
+
+.main__container {
+  @apply z-0 min-h-screen bg-center bg-fixed bg-cover;
+  background-image: url("/forest.png");
+
+}
+
+p {
+  font-family: var(--font-noto-serif);
+}
+
+
+
+body {
+
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+/* @keyframes moving-left {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+} */
+
+.carousel-wrap {
+  padding-top: 5em;
+}
+
+.carousel-wrap:hover .carousel-track {
+  animation-play-state: paused;
+}
+
+.project-card:hover {
+
+
+  border-radius: 10px;
+  z-index: 10;
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.project-card {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 1em;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(8px);
+}
+
+
+.object-cover {
+  border-radius: 10px;
+  width: 200px;
+  transition: transform 1s ease;
+  transform: scale(1.08);
+}
+
+.projectName {
+  background-color: var(--title-bg);
+  padding: 0.5em;
+  border: 1px solid rgba(255, 255, 255, 0.238);
+  margin: 1em;
+  text-align: center;
+  border-radius: 10px;
+}
